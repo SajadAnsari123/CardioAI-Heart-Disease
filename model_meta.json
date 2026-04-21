@@ -1,0 +1,42 @@
+{
+  "rf_accuracy": 75.41,
+  "lr_accuracy": 80.33,
+  "rf_auc": 0.8712,
+  "lr_auc": 0.8712,
+  "rf_cv_accuracy": 82.1,
+  "total_patients": 302,
+  "disease_rate": 54.3,
+  "mean_age": 54.4,
+  "mean_chol": 246.5,
+  "mean_thalach": 149.6,
+  "feature_cols": [
+    "age",
+    "sex",
+    "cp",
+    "trestbps",
+    "chol",
+    "fbs",
+    "restecg",
+    "thalach",
+    "exang",
+    "oldpeak",
+    "slope",
+    "ca",
+    "thal"
+  ],
+  "feature_importances": {
+    "age": 0.0868,
+    "sex": 0.0375,
+    "cp": 0.1663,
+    "trestbps": 0.0701,
+    "chol": 0.0709,
+    "fbs": 0.0091,
+    "restecg": 0.024,
+    "thalach": 0.1287,
+    "exang": 0.0728,
+    "oldpeak": 0.0931,
+    "slope": 0.0315,
+    "ca": 0.1094,
+    "thal": 0.0997
+  }
+}
